@@ -1,0 +1,20 @@
+# Python script to demonstrate unit testing the add() function
+
+# Import the required modules
+import unittest
+from add import add
+
+class TestAddFunction(unittest.TestCase):
+   def test_add_positive(self):
+      self.assertEqual(add(3, 2), 5)
+
+   def test_add_negative(self):
+      self.assertEqual(add(-3, -5), -8)
+
+   def test_add_mixed_numbers(self):
+      self.assertEqual(add(-4, 2), -2)
+
+
+# Run the test
+if __name__ == '__main__':
+   unittest.main()
